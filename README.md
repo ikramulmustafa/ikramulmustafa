@@ -42,7 +42,7 @@ Most production code lives in client and employer repos. Here's what I can point
 ## 💼 What I'm open to
 
 - Senior remote roles (global hiring)
-- Relocation to EU / UK for the right role
+- Relocation to EU / UK / USA / Australia for the right role
 - AI engineering contracts and consulting
 - Best fit: companies building AI into existing products with real users, not chasing AGI demos
 
