@@ -39,6 +39,15 @@ Most production code lives in client and employer repos. Here's what I can point
 
 ---
 
+## ✍️ Latest writing
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+More on [ikramulmustafa.com/blog](https://ikramulmustafa.com/blog). Free AI calculators (token counter, API, chatbot and agent costs, automation ROI): [ikramulmustafa.com/tools](https://ikramulmustafa.com/tools)
+
+---
+
 ## 💼 What I'm open to
 
 - Senior remote roles (global hiring)
