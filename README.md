@@ -42,11 +42,11 @@ Most production code lives in client and employer repos. Here's what I can point
 ## ✍️ Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [OpenAI Paused Its EIM1 Agent Experiment: What to Check](https://ikramulmustafa.com/blog/openai-paused-its-eim1-agent-experiment-what-to-check)
+- [AI Model Benchmark, December 2026: Claude vs GPT](https://ikramulmustafa.com/blog/ai-model-benchmark-december-2026-claude-vs-gpt)
 - [CodeIgniter 3 to 4 Migration: Steps That Hold Up](https://ikramulmustafa.com/blog/codeigniter-3-to-4-migration-steps-that-hold-up)
 - [Laravel Dimensions Rule and SVG Uploads: What to Check](https://ikramulmustafa.com/blog/laravel-dimensions-rule-and-svg-uploads-what-to-check)
 - [Physician Scheduling Software: What to Look For](https://ikramulmustafa.com/blog/physician-scheduling-software-what-to-look-for)
-- [Do AI Engineers Still Matter With Coding Agents?](https://ikramulmustafa.com/blog/do-ai-engineers-still-matter-with-coding-agents)
-- [Node.js Event Loop Blocking: How to Diagnose It](https://ikramulmustafa.com/blog/nodejs-event-loop-blocking-how-to-diagnose-it)
 <!-- BLOG-POST-LIST:END -->
 
 More on [ikramulmustafa.com/blog](https://ikramulmustafa.com/blog). Free AI calculators (token counter, API, chatbot and agent costs, automation ROI): [ikramulmustafa.com/tools](https://ikramulmustafa.com/tools)
