@@ -37,6 +37,8 @@ Most production code lives in client and employer repos. Here's what I can point
 - **Doorhub.dk** — Last-mile delivery backend for Denmark's quick-commerce marketplace.
 - **UCaaS Operations Platform** — 19-module operations platform for a US recruiting firm with Twilio voice/SMS, CRM sync, and real-time broadcast events.
 
+🔧 **[laravel/ai](https://github.com/laravel/ai/pull/1331)**: contributor to the official Laravel AI SDK. My merged fix stops an unfinished OpenRouter answer from being treated as a success, so failover can run.
+
 ---
 
 ## ✍️ Latest writing
